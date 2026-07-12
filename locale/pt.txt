@@ -1,0 +1,23 @@
+#: locale=pt
+
+## Media
+
+### Audio
+audiores_5AA6FFA4_546B_AEDF_4196_992BE895A384.url = media/audio_5ABD86C8_546B_DE57_41D2_B4DBB50C629E_pt.mp3
+
+### Audio Subtitles
+
+### Title
+panorama_597CD29A_5424_80D1_4194_8EB87EC67AA6.label = IMG_0688-HDR Panorama
+panorama_5F7DAD0B_5424_81B6_41B2_C48246D555C0.label = IMG_0700-HDR Panorama
+panorama_5F70A272_5424_8056_41C7_91ABFEDEC85C.label = IMG_0715-HDR Panorama
+panorama_5F7097B8_5424_80D2_41D0_617E86573126.label = IMG_0727-HDR Panorama
+panorama_5F70CD41_5424_81B2_41A1_DBCDFC1C41B5.label = IMG_0739-HDR Panorama
+
+## Tour
+
+### Description
+tour.description = Sejam Bem-vindos ao Tour Virtual 360°
+
+### Title
+tour.name = Nuur Lebanese Bakery
